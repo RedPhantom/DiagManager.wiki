@@ -1,3 +1,6 @@
+_Edited to match 29/01/2017-build, commit 1a8cc29_
+
+
 Intro.js (`js/Intro.js`) is the first customized script loaded onto the applications. It is used to:
 * Update the data source to read from.
 * Handle the page-loading event.
