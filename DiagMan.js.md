@@ -1,3 +1,4 @@
+_Updated to 22/01/2017-build, commit 9c581ee_
 DiagMan (`js/DiagMan.js`) is used to:
 * Perform the search in the ICD-9 entries.
 * Add the results to the table.
